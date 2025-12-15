@@ -1,0 +1,2 @@
+# vscode-jupyter-practice
+practice
